@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d26f4ca] - 2026-12-20 11:27:27 IST
+
+- **Progression**: `a2b4a70` --> `85e0a69` --> `0bc95d4` --> `d26f4ca`
+- **Old Commit Hash**: `0bc95d4`
+- **New Commit Hash**: `d26f4ca`
+- **Timestamp (IST)**: `2026-12-20 11:27:27 IST`
+- **Commit Message**: `feat: build Local Community neighbourhood accessibility feedback app`
+
+### Progression Summary
+Added the full Local Community (Accessly) mobile-first React + Vite app inside `Source-Code/` while leaving all existing Common Template files intact.
+Implemented all core screens: Home with search/category/status filters, Report Issue with photo upload and presets, Issue Details with status tracking and comments, My Reports / Saved Progress, and the interactive Street Accessibility Check activity.
+Bundled five local offline neighbourhood photos in `Source-Code/public/images/`, saved desktop and mobile Chrome screenshots in `assets/screenshots/01-home-desktop.png` and `assets/screenshots/02-home-mobile.png`, and added accessibility display controls (`Aa` text size and high contrast).
+Updated `.gitignore` to exclude `**/node_modules/` and `**/dist/` so dependencies and build artifacts are not committed.
+
+### Keylogger Report
+`setup/keylogger/Windows/logs/` contains only `.gitkeep`; no `.log` file was recorded for this session.
+No keylogger process log exists to compare against the changes in commit `d26f4ca`.
+Start the Windows keylogger in `setup/keylogger/Windows/` if keystroke logging is needed for future commits.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
