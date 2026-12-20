@@ -21,3 +21,8 @@
 # OS noise
 .DS_Store
 Thumbs.db
+
+# Node / Vite dependencies and build output
+**/node_modules/
+**/dist/
+
